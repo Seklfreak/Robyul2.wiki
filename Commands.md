@@ -1,0 +1,66 @@
+# About
+- `_about` information about the bot.
+
+# Stats
+- `_stats` statistics of the bot.
+
+# Uptime
+- `_uptime` uptime of the bot.
+
+# Mod
+- `_cleanup after <after message id> [<until message id>]` cleans up after the first message id until the end, or the second message id if provided.
+- `_cleanup messages <n>` cleans up the last <n> messages.
+- `_mute server <@user or user id>` mutes the user on the whole server.
+- `_unmute server <@user or user id>` unmutes the user on the whole server.
+- `_kick <@user or user id>` kicks the user from the server.
+- `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last <days> days of messages if provided.
+
+# Music
+- `_join` order robyul to join the voice channel you are in. 
+- `_leave` order robyul to leave the voice chat. 
+- `_play` start playing. 
+- `_pause` pause the music. Use `_play` to unpause.
+- `_skip` skips the current track.
+- `_stop` stops the music and deletes the current playlist.
+- `_np` shows information about the currently playing track.
+- `_add <url>` adds <url> to the playlist.
+_ `_playlist` shows the currently active playlist. 
+
+# Translator
+- `_translate <language from> <language to> <text>` translates the provided text using google translate. A full list of all language codes can be found here: https://cloud.google.com/translate/docs/languages.
+
+# Ping
+- `_ping` checks the current ping from the bot to discord. 
+
+# Urban Dictionary
+- `_urban <word>` checks the definition for the provided word on urbandictionary.com.  
+
+# Weather
+- `_weather <location>` checks the weather for the given location. 
+
+# VLive
+- `_vlive <vlive channel name>` gives information about the channel. 
+- `_vlive add <vlive channel name> <discord channel name>` adds a vlive channel to a channel to get notified of new updates. 
+- `_vlive list` lists all active vlive channels on this server. 
+- `_vlive delete <vlive channel id>` deletes a vlive channel from this server. 
+
+# Twitter
+- `_twitter <twitter username>` gives information about the twitter account. 
+- `_twitter add <twitter username> <discord channel name>` adds a twitter account to a channel to get notified of new updates. 
+- `_twitter list` lists all active twitter accounts on this server. 
+- `_twitter delete <twitter username>` deletes a twitter account from this server. 
+
+# Instagram
+- `_instagram <instagram username>` gives information about the instagram account. 
+- `_instagram add <instagram username> <discord channel name>` adds an instagram account to a channel to get notified of new updates. 
+- `_instagram list` lists all active instagram accounts on this server. 
+- `_instagram delete <instagram username>` deletes an instagram account from this server. 
+
+# Facebook
+- `_facebook <facebook page name>` gives information about the facebook page. 
+- `_facebook add <facebook page name> <discord channel name>` adds a facebook page to a channel to get notified of new updates. 
+- `_facebook list` lists all active facebook pages on this server. 
+- `_facebook delete <facebook page name>` deletes facebook page from this server. 
+
+# Reminders
+- `_remind <text> <time (eg. 10 pm)>` reminds you of <text> on <time>.
