@@ -63,4 +63,4 @@ _ `_playlist` shows the currently active playlist.
 - `_facebook delete <facebook page name>` deletes facebook page from this server. 
 
 # Reminders
-- `_remind <text> <time (eg. 10 pm)>` reminds you of <text> on <time>.
+- `_remind <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
