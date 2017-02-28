@@ -67,3 +67,11 @@ _ `_playlist` shows the currently active playlist.
 
 # WolframAlpha
 - `_w <question>` ask WolframAlpha a question.
+
+# LastFM
+- `_lf [<username or @user>]` get information about you or an user.
+- `_lf np [<username or @user>]` find what you or an user is currently listening to.
+- `_lf topartists [<username or @user>]` get your or an users top artists.
+- `_lf toptracks [<username or @user>]` get your or an users top tracks.
+- `_lf topalbums [<username or @user>]` get your or an users top albums.
+- `_lf set <username>` saves your own username so you don't have to type it every time.
