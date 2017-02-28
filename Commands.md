@@ -64,3 +64,6 @@ _ `_playlist` shows the currently active playlist.
 
 # Reminders
 - `_remind <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
+
+# WolframAlpha
+- `_w <question>` ask WolframAlpha a question.
