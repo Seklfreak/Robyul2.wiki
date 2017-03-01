@@ -81,3 +81,7 @@ _ `_playlist` shows the currently active playlist.
 
 # Bias
 - `_bias-help` shows information about the bias settings.
+
+# Module-less
+- `_help` get a link to this site.
+- `@Robyul <message>` chat with robyul.
