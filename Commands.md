@@ -75,3 +75,6 @@ _ `_playlist` shows the currently active playlist.
 - `_lf toptracks [<lastfm username or @user>]` get your or an users top tracks.
 - `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
 - `_lf set <lastfm username>` saves your own username so you don't have to type it every time.
+
+# Bias
+- `_bias-help` shows information about the bias settings.
