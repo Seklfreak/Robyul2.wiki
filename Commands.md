@@ -3,6 +3,8 @@
 
 # Stats
 - `_stats` statistics of the bot.
+- `_userinfo [<@user or user id>]` information about a user.
+- `_serverinfo` information about a server.
 
 # Uptime
 - `_uptime` uptime of the bot.
