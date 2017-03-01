@@ -5,6 +5,7 @@
 - `_stats` statistics of the bot.
 - `_userinfo [<@user or user id>]` information about a user.
 - `_serverinfo` information about a server.
+- `_serverlist` shows a list with all servers robyul is on.
 
 # Uptime
 - `_uptime` uptime of the bot.
