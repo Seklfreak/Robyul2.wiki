@@ -82,6 +82,7 @@ _ `_playlist` shows the currently active playlist.
 # Bias
 - `_bias help` shows information about the bias settings.
 - `_bias refresh` updates the cached bias config.
+- `_bias new-config` creates a new empty config in the database.
 
 # Guild Announcements
 _ `_guildannouncements set guild_join <channel> <text>` enables the welcome message with <text> in <channel>.
