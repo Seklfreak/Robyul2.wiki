@@ -85,10 +85,10 @@ _ `_playlist` shows the currently active playlist.
 - `_bias new-config` creates a new empty config in the database.
 
 # Guild Announcements
-_ `_guildannouncements set guild_join <channel> <text>` enables the welcome message with <text> in <channel>.
-_ `_guildannouncements set guild_leave <channel> <text>` enables the goodbye message with <text> in <channel>.
-_ `_guildannouncements set guild_join` disables the welcome message.
-_ `_guildannouncements set guild_leave` disables the goodbye message.
+- `_guildannouncements set guild_join <channel> <text>` enables the welcome message with <text> in <channel>.
+- `_guildannouncements set guild_leave <channel> <text>` enables the goodbye message with <text> in <channel>.
+- `_guildannouncements set guild_join` disables the welcome message.
+- `_guildannouncements set guild_leave` disables the goodbye message.
 
 Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISCRIMINATOR}`, `{USER_NUMBER}`, `{USER_MENTION}`, `{GUILD_NAME}` and `{GUILD_ID}`. `{USER_MENTION}` and `{USER_NUMBER}` is not usefulfor guild_leave.
 
