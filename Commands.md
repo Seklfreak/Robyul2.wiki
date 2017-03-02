@@ -83,6 +83,14 @@ _ `_playlist` shows the currently active playlist.
 - `_bias help` shows information about the bias settings.
 - `_bias refresh` updates the cached bias config.
 
+# Guild Announcements
+_ `_guildannouncements set guild_join <channel> <text>` enables the welcome message with <text> in <channel>.
+_ `_guildannouncements set guild_leave <channel> <text>` enables the goodbye message with <text> in <channel>.
+_ `_guildannouncements set guild_join` disables the welcome message.
+_ `_guildannouncements set guild_leave` disables the goodbye message.
+
+Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISCRIMINATOR}`, `{USER_NUMBER}`, `{USER_MENTION}`, `{GUILD_NAME}` and `{GUILD_ID}`. `{USER_MENTION}` and `{USER_NUMBER}` is not usefulfor guild_leave.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
