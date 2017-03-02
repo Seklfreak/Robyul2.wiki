@@ -80,7 +80,8 @@ _ `_playlist` shows the currently active playlist.
 - `_lf set <lastfm username>` saves your own username so you don't have to type it every time.
 
 # Bias
-- `_bias-help` shows information about the bias settings.
+- `_bias help` shows information about the bias settings.
+- `_bias refresh` updates the cached bias config.
 
 # Module-less
 - `_help` get a link to this site.
