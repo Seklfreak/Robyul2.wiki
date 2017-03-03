@@ -98,6 +98,10 @@ _ `_playlist` shows the currently active playlist.
 
 Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISCRIMINATOR}`, `{USER_NUMBER}`, `{USER_MENTION}`, `{GUILD_NAME}` and `{GUILD_ID}`. `{USER_MENTION}` and `{USER_NUMBER}` is not usefulfor guild_leave.
 
+# Charts
+- `_melon realtime` view the latest melon realtime stats.
+- `_melon daily` view the melon daily stats of today.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
