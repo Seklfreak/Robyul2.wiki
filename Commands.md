@@ -103,6 +103,9 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_ichart daily` view the ichart daily stats of today.
 - `_melon realtime` view the latest melon realtime stats.
 - `_melon daily` view the melon daily stats of today.
+- `_gaon week` view the gaon charts for the current week.
+- `_gaon month` view the gaon charts for the current month.
+- `_gaon year` view the gaon charts for the current year.
 
 # Module-less
 - `_help` get a link to this site.
