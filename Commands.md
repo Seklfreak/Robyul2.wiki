@@ -99,6 +99,8 @@ _ `_playlist` shows the currently active playlist.
 Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISCRIMINATOR}`, `{USER_NUMBER}`, `{USER_MENTION}`, `{GUILD_NAME}` and `{GUILD_ID}`. `{USER_MENTION}` and `{USER_NUMBER}` is not usefulfor guild_leave.
 
 # Charts
+- `_ichart realtime` view the latest ichart realtime stats.
+- `_ichart daily` view the ichart daily stats of today.
 - `_melon realtime` view the latest melon realtime stats.
 - `_melon daily` view the melon daily stats of today.
 
