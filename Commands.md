@@ -65,6 +65,12 @@ _ `_playlist` shows the currently active playlist.
 - `_facebook list` lists all active facebook pages on this server. 
 - `_facebook delete <facebook page name>` deletes facebook page from this server. 
 
+# Twitch
+- `_twitch <twitch channel name>` gives information about the channel. 
+- `_twitch add <twitch channel name> <discord channel name>` adds a twitch channel to a channel to get notified of new updates. 
+- `_twitch list` lists all active twitch channels on this server. 
+- `_twitch delete <twitch channel id>` deletes a twitch channel from this server.
+
 # Reminders
 - `_remind <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
 
