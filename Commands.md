@@ -111,6 +111,8 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_noti add <keyword(s)>` you will get notified if someone uses the keyword. 
 - `_noti list` lists all active keywords on this server. 
 - `_noti delete <keyword(s)>` deletes a keyword from this server. 
+- `_noti ignore-channel <channel>` lets the notification module ignore the given channel. Run it again to turn it on again. 
+- `_noti ignore-channel list` lists all ignored channels on this server. 
 
 # Module-less
 - `_help` get a link to this site.
