@@ -107,6 +107,11 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_gaon month` view the gaon charts for the current month.
 - `_gaon year` view the gaon charts for the current year.
 
+# Notifications
+- `_noti add <keyword(s)>` you will get notified if someone uses the keyword. 
+- `_noti list` lists all active keywords on this server. 
+- `_noti delete <keyword(s)>` deletes a keyword from this server. 
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
