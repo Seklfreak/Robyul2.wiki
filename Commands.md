@@ -17,6 +17,7 @@
 - `_unmute server <@user or user id>` unmutes the user on the whole server.
 - `_kick <@user or user id>` kicks the user from the server.
 - `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last <days> days of messages if provided.
+- `_echo <channel> <message>` make the bot say <message> in the specified <channel>.
 
 # Music
 - `_join` order robyul to join the voice channel you are in. 
