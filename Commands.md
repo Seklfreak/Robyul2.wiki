@@ -73,7 +73,7 @@ _ `_playlist` shows the currently active playlist.
 - `_twitch delete <twitch channel id>` deletes a twitch channel from this server.
 
 # Reminders
-- `_remind <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
+- `_remindme <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
 
 # WolframAlpha
 - `_w <question>` ask WolframAlpha a question.
