@@ -44,31 +44,31 @@ _ `_playlist` shows the currently active playlist.
 
 # VLive
 - `_vlive <vlive channel name>` gives information about the channel. 
-- `_vlive add <vlive channel name> <discord channel name>` adds a vlive channel to a channel to get notified of new updates. 
+- `_vlive add <vlive channel name> <discord channel>` adds a vlive channel to a channel to get notified of new updates. 
 - `_vlive list` lists all active vlive channels on this server. 
 - `_vlive delete <vlive channel id>` deletes a vlive channel from this server. 
 
 # Twitter
 - `_twitter <twitter username>` gives information about the twitter account. 
-- `_twitter add <twitter username> <discord channel name>` adds a twitter account to a channel to get notified of new updates. 
+- `_twitter add <twitter username> <discord channel>` adds a twitter account to a channel to get notified of new updates. 
 - `_twitter list` lists all active twitter accounts on this server. 
 - `_twitter delete <twitter username>` deletes a twitter account from this server. 
 
 # Instagram
 - `_instagram <instagram username>` gives information about the instagram account. 
-- `_instagram add <instagram username> <discord channel name>` adds an instagram account to a channel to get notified of new updates. 
+- `_instagram add <instagram username> <discord channel>` adds an instagram account to a channel to get notified of new updates. 
 - `_instagram list` lists all active instagram accounts on this server. 
 - `_instagram delete <instagram username>` deletes an instagram account from this server. 
 
 # Facebook
 - `_facebook <facebook page name>` gives information about the facebook page. 
-- `_facebook add <facebook page name> <discord channel name>` adds a facebook page to a channel to get notified of new updates. 
+- `_facebook add <facebook page name> <discord channel>` adds a facebook page to a channel to get notified of new updates. 
 - `_facebook list` lists all active facebook pages on this server. 
 - `_facebook delete <facebook page name>` deletes facebook page from this server. 
 
 # Twitch
 - `_twitch <twitch channel name>` gives information about the channel. 
-- `_twitch add <twitch channel name> <discord channel name>` adds a twitch channel to a channel to get notified of new updates. 
+- `_twitch add <twitch channel name> <discord channel>` adds a twitch channel to a channel to get notified of new updates. 
 - `_twitch list` lists all active twitch channels on this server. 
 - `_twitch delete <twitch channel id>` deletes a twitch channel from this server.
 
