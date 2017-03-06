@@ -6,6 +6,7 @@
 - `_userinfo [<@user or user id>]` information about a user.
 - `_serverinfo` information about a server.
 - `_serverlist` shows a list with all servers robyul is on.
+- `_voicestats [<@user or user id>]` shows the voice stats of an user.
 
 # Uptime
 - `_uptime` uptime of the bot.
