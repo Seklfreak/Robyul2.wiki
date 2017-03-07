@@ -7,6 +7,7 @@
 - `_serverinfo` information about a server.
 - `_serverlist` shows a list with all servers robyul is on.
 - `_voicestats [<@user or user id>]` shows the voice stats of an user.
+- `_voicestats top` shows the top voice users on this server.
 
 # Uptime
 - `_uptime` uptime of the bot.
@@ -115,6 +116,12 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_noti delete <keyword(s)>` deletes a keyword from this server. 
 - `_noti ignore-channel <channel>` lets the notification module ignore the given channel **for all users on this server**. Run it again to turn it on again. 
 - `_noti ignore-channel list` lists all ignored channels on this server. 
+
+# osu!
+- `_osu <username>` shows osu-classic stats for the username.
+- `_osu!mania <username>` shows osu-mania stats for the username.
+- `_osu!ctb <username>` shows osu catch-the-beat stats for the username.
+- `_osu!taiko <username>` shows osu-taiko stats for the username.
 
 # Module-less
 - `_help` get a link to this site.
