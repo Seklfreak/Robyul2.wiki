@@ -123,6 +123,10 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_osu!ctb <username>` shows osu catch-the-beat stats for the username.
 - `_osu!taiko <username>` shows osu-taiko stats for the username.
 
+# levels
+- `_level <username>` shows the stats of an user.
+- `_level top` shows the top chatters on a server.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
