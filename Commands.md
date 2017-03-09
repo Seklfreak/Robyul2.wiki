@@ -127,6 +127,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_level <username>` shows the stats of an user.
 - `_level top` shows the top chatters on a server.
 - `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforhand.
+- `_profile` displays your profile.
 
 # gfycat
 - `_gfy [<link>]` creates a gfycat of the passed link or the file attached to the command message.
