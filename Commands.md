@@ -135,6 +135,13 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 # Gallery
 - `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to <target channel> from the <source channel>. Links get reposted in the gallery channel.
 
+# Mirror
+- `_mirror new` creates a new empty mirror entry.
+- `_mirror add-channel <mirror id> <channel> <webhook id> <webhook token>` adds a new channel to a mirror entry.
+- `_mirror list` lists all mirror entries.
+- `_mirror delete <mirror id>` deletes the mirror.
+- `_mirror refresh` refreshes the mirror config.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
