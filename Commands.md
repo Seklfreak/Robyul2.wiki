@@ -142,6 +142,12 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_mirror delete <mirror id>` deletes the mirror.
 - `_mirror refresh` refreshes the mirror config.
 
+# RandomPictures
+- `_pic [<name>]` get a picture of the source with the <name> label. Checks your roles if you don't pass a <name>.
+- `_randompictures new-config` creates a new empty config.
+- `_randompictures list` lists all sources.
+- `_randompictures refresh <source id>` refreshes the specified source.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
