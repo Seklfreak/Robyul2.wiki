@@ -1,3 +1,5 @@
+**If you want Robyul in your Discord Server DM `Sekl#7397` on Discord! ✨**
+
 # About
 - `_about` information about the bot.
 
