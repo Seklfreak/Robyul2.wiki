@@ -153,6 +153,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 
 # Choice
 _ `_choose <option a> <option b> [...]` chooses an option at random. Encapsulate options with spaces with double quotes. 
+_ `_rol [<max n, default: 100>]` chooses an random number between 1 and <max n>. 
 
 # Module-less
 - `_help` get a link to this site.
