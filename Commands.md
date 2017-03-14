@@ -151,6 +151,9 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_randompictures list` lists all sources.
 - `_randompictures refresh <source id>` refreshes the specified source.
 
+# Choice
+_ `_choose <option a> <option b> [...]` chooses an option at random. Encapsulate options with spaces with double quotes. 
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
