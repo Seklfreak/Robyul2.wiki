@@ -10,6 +10,7 @@
 - `_serverlist` shows a list with all servers robyul is on.
 - `_voicestats [<@user or user id>]` shows the voice stats of an user.
 - `_voicestats top` shows the top voice users on this server.
+- `_emotes` shows a list of all custom emotes on the server.
 
 # Uptime
 - `_uptime` uptime of the bot.
