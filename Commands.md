@@ -1,4 +1,4 @@
-**If you want Robyul in your Discord Server DM `Sekl#7397` on Discord! ✨**
+**If you want Robyul in your Discord Server DM `Sekl#7397` on Discord! **
 
 # About
 - `_about` information about the bot.
@@ -155,6 +155,13 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 # Choice
 - `_choose <option a> <option b> [...]` chooses an option at random. Encapsulate options with spaces with double quotes. 
 - `_roll [<max n, default: 100>]` chooses an random number between 1 and <max n>. 
+
+# Commands
+- `_commands add <command name> <command content>` Adds a new custom command.
+- `_commands delete <command name>` Deletes a custom command.
+- `_commands edit  <command name> <new content>` Replaces a custom command.
+- `_commands list` Lists all custom commands on this server.
+- `_commands refresh` Refreshes the custom command cache.
 
 # Module-less
 - `_help` get a link to this site.
