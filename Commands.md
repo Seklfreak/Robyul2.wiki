@@ -164,6 +164,13 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_commands info <command name>` Shows information about a specific custom command.
 - `_commands search <text>` search commands with <text> in the command name.
 - `_commands refresh` Refreshes the custom command cache.
+- `_commands import-json (attach a json file)` Import custom commands from a json file. Format:
+```
+{
+    "command_a" : "content a",
+    "command_b" : "content b"
+}
+```
 
 # Module-less
 - `_help` get a link to this site.
