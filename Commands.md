@@ -161,6 +161,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_commands delete <command name>` Deletes a custom command.
 - `_commands edit  <command name> <new content>` Replaces a custom command.
 - `_commands list` Lists all custom commands on this server.
+- `_commands search <text>` search commands with <text> in the command name.
 - `_commands refresh` Refreshes the custom command cache.
 
 # Module-less
