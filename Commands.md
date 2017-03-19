@@ -1,4 +1,4 @@
-**If you want Robyul in your Discord Server DM `Sekl#7397` on Discord! **
+**If you want Robyul in your Discord Server DM `Sekl#7397` on Discord!**
 
 # About
 - `_about` information about the bot.
@@ -17,12 +17,12 @@
 
 # Mod
 - `_cleanup after <after message id> [<until message id>]` cleans up after the first message id until the end, or the second message id if provided.
-- `_cleanup messages <n>` cleans up the last <n> messages.
+- `_cleanup messages <n>` cleans up the last `<n>` messages.
 - `_mute server <@user or user id>` mutes the user on the whole server.
 - `_unmute server <@user or user id>` unmutes the user on the whole server.
 - `_kick <@user or user id>` kicks the user from the server.
-- `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last <days> days of messages if provided.
-- `_echo <channel> <message>` make the bot say <message> in the specified <channel>.
+- `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last `<days>` days of messages if provided.
+- `_echo <channel> <message>` make the bot say `<message>` in the specified `<channel>`.
 
 # Music
 - `_join` order robyul to join the voice channel you are in. 
@@ -78,7 +78,7 @@ _ `_playlist` shows the currently active playlist.
 - `_twitch delete <twitch channel id>` deletes a twitch channel from this server.
 
 # Reminders
-- `_remindme <text> <time (eg. "in 2 hours")>` reminds you of <text> on <time>.
+- `_remindme <text> <time (eg. "in 2 hours")>` reminds you of `<text>` on `<time>`.
 
 # WolframAlpha
 - `_w <question>` ask WolframAlpha a question.
@@ -97,8 +97,8 @@ _ `_playlist` shows the currently active playlist.
 - `_bias new-config` creates a new empty config in the database.
 
 # Guild Announcements
-- `_guildannouncements set guild_join <channel> <text>` enables the welcome message with <text> in <channel>.
-- `_guildannouncements set guild_leave <channel> <text>` enables the goodbye message with <text> in <channel>.
+- `_guildannouncements set guild_join <channel> <text>` enables the welcome message with `<text>` in `<channel>`.
+- `_guildannouncements set guild_leave <channel> <text>` enables the goodbye message with `<text>` in `<channel>`.
 - `_guildannouncements set guild_join` disables the welcome message.
 - `_guildannouncements set guild_leave` disables the goodbye message.
 
@@ -130,14 +130,14 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_level <username>` shows the stats of an user.
 - `_level top` shows the top chatters on a server.
 - `_level global-top` shows the global top chatters.
-- `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforhand.
+- `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforehand.
 - `_profile` displays your profile.
 
 # gfycat
 - `_gfy [<link>]` creates a gfycat of the passed link or the file attached to the command message.
 
 # Gallery
-- `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to <target channel> from the <source channel>. Links get reposted in the gallery channel.
+- `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to `<target channel>` from the `<source channel>`. Links get reposted in the gallery channel.
 
 # Mirror
 - `_mirror create` creates a new empty mirror entry.
@@ -147,14 +147,14 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_mirror refresh` refreshes the mirror config.
 
 # RandomPictures
-- `_pic [<name>]` get a picture of the source with the <name> label. Checks your roles if you don't pass a <name>.
+- `_pic [<name>]` get a picture of the source with the `<name>` label. Checks your roles if you don't pass a `<name>`.
 - `_randompictures new-config` creates a new empty config.
 - `_randompictures list` lists all sources.
 - `_randompictures refresh <source id>` refreshes the specified source.
 
 # Choice
 - `_choose <option a> <option b> [...]` chooses an option at random. Encapsulate options with spaces with double quotes. 
-- `_roll [<max n, default: 100>]` chooses an random number between 1 and <max n>. 
+- `_roll [<max n, default: 100>]` chooses an random number between 1 and `<max n>`. 
 
 # Commands
 - `_commands add <command name> <command content>` Adds a new custom command.
@@ -162,7 +162,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_commands edit  <command name> <new content>` Replaces a custom command.
 - `_commands list` Lists all custom commands on this server.
 - `_commands info <command name>` Shows information about a specific custom command.
-- `_commands search <text>` search commands with <text> in the command name.
+- `_commands search <text>` search commands with `<text>` in the command name.
 - `_commands refresh` Refreshes the custom command cache.
 - `_commands import-json (attach a json file)` Import custom commands from a json file. Format:
 ```
