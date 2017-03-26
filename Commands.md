@@ -11,7 +11,6 @@
 - `_voicestats [<@user or user id>]` shows the voice stats of an user.
 - `_voicestats top` shows the top voice users on this server.
 - `_emotes` shows a list of all custom emotes on the server.
-- `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
 
 # Uptime
 - `_uptime` uptime of the bot.
@@ -24,6 +23,8 @@
 - `_kick <@user or user id>` kicks the user from the server.
 - `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last `<days>` days of messages if provided.
 - `_echo <channel> <message>` make the bot say `<message>` in the specified `<channel>`.
+- `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
+- `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
 
 # Music
 - `_join` order robyul to join the voice channel you are in. 
