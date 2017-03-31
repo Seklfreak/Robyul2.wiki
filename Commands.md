@@ -63,7 +63,7 @@ _ `_playlist` shows the currently active playlist.
 
 # Instagram
 - `_instagram <instagram username>` gives information about the instagram account. 
-- `_instagram add <instagram username> <discord channel>` adds an instagram account to a channel to get notified of new updates. 
+- `_instagram add <instagram username> <discord channel>` adds an instagram account to a channel to get notified of new updates. You will get notified about new posts (picture, video, album), new entries in the story (picture, video) and if the account goes live.
 - `_instagram list` lists all active instagram accounts on this server. 
 - `_instagram delete <instagram username>` deletes an instagram account from this server. 
 
