@@ -26,17 +26,6 @@
 - `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
 - `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
 
-# Music
-- `_join` order robyul to join the voice channel you are in. 
-- `_leave` order robyul to leave the voice chat. 
-- `_play` start playing. 
-- `_pause` pause the music. Use `_play` to unpause.
-- `_skip` skips the current track.
-- `_stop` stops the music and deletes the current playlist.
-- `_np` shows information about the currently playing track.
-- `_add <url>` adds <url> to the playlist.
-_ `_playlist` shows the currently active playlist. 
-
 # Translator
 - `_translate <language from> <language to> <text>` translates the provided text using google translate. A full list of all language codes can be found here: https://cloud.google.com/translate/docs/languages.
 
