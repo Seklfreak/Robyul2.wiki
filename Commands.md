@@ -24,6 +24,7 @@
 - `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last `<days>` days of messages if provided.
 - `_echo <channel> <message>` make the bot say `<message>` in the specified `<channel>`.
 - `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
+- `_inspect-extended [<@user or user id>]` like `_inspect` with more information.
 - `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
 
 # Translator
