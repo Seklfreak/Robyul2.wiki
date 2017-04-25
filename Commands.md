@@ -127,7 +127,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_profile` displays your profile.
 
 # gfycat
-- `_gfy [<link>]` creates a gfycat of the passed link or the file attached to the command message.
+- `_gfy [<link>] [<start in seconds> <duration in seconds>]` creates a gfycat of the passed link or the file attached to the command message.
 
 # Gallery
 - `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to `<target channel>` from the `<source channel>`. Links get reposted in the gallery channel.
