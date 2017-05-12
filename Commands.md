@@ -42,7 +42,7 @@
 
 # VLive
 - `_vlive <vlive channel name>` gives information about the channel. 
-- `_vlive add <vlive channel name> <discord channel>` adds a vlive channel to a channel to get notified of new updates. 
+- `_vlive add <vlive channel name> <discord channel> [<Name of the role to mention>]` adds a vlive channel to a channel to get notified of new updates. 
 - `_vlive list` lists all active vlive channels on this server. 
 - `_vlive delete <vlive channel id>` deletes a vlive channel from this server. 
 
