@@ -172,7 +172,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_cat` Shows a random cat image!
 
 # Rock-Paper-Scissors
-_ `_rps <rock|paper|scissors>` Play rock-paper-scissors withRobyul.
+- `_rps <rock|paper|scissors>` Play rock-paper-scissors withRobyul.
 
 # Module-less
 - `_help` get a link to this site.
