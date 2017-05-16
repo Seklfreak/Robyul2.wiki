@@ -168,6 +168,12 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 # Spoilers
 - `_spoiler <your text>` creates a spoiler with your text. Text doesn't get hidden on mobile.
 
+# Cat
+- `_cat` Shows a random cat image!
+
+# Rock-Paper-Scissors
+_ `_rps <rock|paper|scissors>` Play rock-paper-scissors withRobyul.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
