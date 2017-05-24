@@ -174,6 +174,10 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 # Rock-Paper-Scissors
 - `_rps <rock|paper|scissors>` Play rock-paper-scissors with Robyul.
 
+# Reaction polls
+- `_reactionpolls create "<Poll Text>" <max number of votes> <allowed emotes ...>` Creates a poll where users can vote using reactions.
+- `_reactionpolls refresh` refreshes the reaction polls database.
+
 # Module-less
 - `_help` get a link to this site.
 - `@Robyul <message>` chat with robyul.
