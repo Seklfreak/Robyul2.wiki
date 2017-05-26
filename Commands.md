@@ -85,6 +85,7 @@
 - `_lf set <lastfm username>` saves your own username so you don't have to type it every time.
 
 # Bias
+- `_bias stats` view statitics about the assigned bias roles on this server.
 - `_bias help` shows information about the bias settings.
 - `_bias refresh` updates the cached bias config.
 - `_bias new-config` creates a new empty config in the database.
