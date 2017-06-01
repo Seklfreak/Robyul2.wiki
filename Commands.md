@@ -11,7 +11,7 @@
 - `_voicestats [<@user or user id>]` shows the voice stats of an user.
 - `_voicestats top` shows the top voice users on this server.
 - `_emotes` shows a list of all custom emotes on the server.
-- `_memberlist` shows a list of all members on your server ordered by the date they joined the server.
+- `_memberlist [<page #>]` shows a list of all members on your server ordered by the date they joined the server.
 
 # Uptime
 - `_uptime` uptime of the bot.
