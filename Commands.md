@@ -28,6 +28,7 @@
 - `_inspect-extended [<@user or user id>]` like `_inspect` with more information.
 - `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
 - `_search-user <search text>` searches for users with text in their name.
+- `_leave-server <server id>` makes robyul leave a server. [bot owner]
 
 # Translator
 - `_translate <language from> <language to> <text>` translates the provided text using google translate. A full list of all language codes can be found here: https://cloud.google.com/translate/docs/languages.
