@@ -1,5 +1,9 @@
 **If you want Robyul in your Discord Server DM `Sekl#7397` on Discord!**
 
+Admin Roles: `Admin`, `Admins`
+Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`
+(DM `Sekl#7397` if you think a role should be added.)
+
 # About
 - `_about` information about the bot.
 
@@ -180,6 +184,11 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 # Reaction polls
 - `_reactionpolls create "<Poll Text>" <max number of votes> <allowed emotes ...>` Creates a poll where users can vote using reactions.
 - `_reactionpolls refresh` refreshes the reaction polls database.
+
+# Nuke
+- `_nuke participate [<log channel>]` participate in the nuke feature. Call it with the channel parameter to enable the feature and without to disable the feature. It will show a message explaining the feature before you can choose to enable the feature. [admins]
+- `_nuke log` shows past nukes. [mods]
+- `_nuke user <user id/mention> "<reason>"` nukes a user. [nuke mods]
 
 # Module-less
 - `_help` get a link to this site.
