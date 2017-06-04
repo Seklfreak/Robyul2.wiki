@@ -1,7 +1,9 @@
 **If you want Robyul in your Discord Server DM `Sekl#7397` on Discord!**
 
 Admin Roles: `Admin`, `Admins`
+
 Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`
+
 (DM `Sekl#7397` if you think a role should be added.)
 
 # About
