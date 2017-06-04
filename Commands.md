@@ -193,7 +193,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_nuke user <user id/mention> "<reason>"` nukes a user. [nuke mods]
 
 # Dig
-- `_dig <name, eg: slmn.de> <type, eg: AAAA> [@<DNS server>]` do dns queries.
+- `_dig <name (eg. slmn.de)> <type, (eg. AAAA)> [@<DNS server>]` do dns queries.
 
 # Module-less
 - `_help` get a link to this site.
