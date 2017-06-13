@@ -108,7 +108,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 
 # Charts
 - `_ichart realtime` view the latest ichart realtime stats.
-- `_ichart daily` view the ichart daily stats of today.
+- `_ichart week` view the ichart weekly stats.
 - `_melon realtime` view the latest melon realtime stats.
 - `_melon daily` view the melon daily stats of today.
 - `_gaon week` view the gaon charts for the current week.
