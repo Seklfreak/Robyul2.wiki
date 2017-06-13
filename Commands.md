@@ -134,6 +134,10 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_level global-top` shows the global top chatters.
 - `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforehand.
 - `_profile` displays your profile.
+- `_levels ignore user <@user or user id>` toggles exp calculation for the user. [admin]
+- `_levels ignore channel <channel # or id>` toggles exp calculation for the channel. [admin]
+- `_levels ignore list` shows currently ignored users and channels. [mod]
+- `_levels reset user <@user or user id>` shows currently ignored users and channels. [admin]
 
 # gfycat
 - `_gfy [<link>] [<start in seconds> <duration in seconds>]` creates a gfycat of the passed link or the file attached to the command message.
