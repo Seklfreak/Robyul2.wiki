@@ -6,7 +6,7 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`
 
 (DM `Sekl#7397` if you think a role should be added.)
 
-### Hosting is expensive and developing is time consuming: [Support me on Patreon](https://www.patreon.com/sekl)
+### Hosting is expensive and developing is time consuming: [Support me on Patreon!](https://www.patreon.com/sekl)
 
 # Donators
 - `_donators` View a list of all people who donated for Robyul!
