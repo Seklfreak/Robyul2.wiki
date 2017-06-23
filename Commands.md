@@ -151,7 +151,10 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_streamable [<link>]` creates a streamable of the passed link or the file attached to the command message.
 
 # Gallery
-- `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to `<target channel>` from the `<source channel>`. Links get reposted in the gallery channel.
+- `_gallery add <source channel> <target channel> <webhook id> <webhook token>` Adds a gallery to `<target channel>` from the `<source channel>`. Links get reposted in the gallery channel. [Admin]
+- `_gallery list` lists all active galleries. 
+- `_gallery delete <galleryid>` deletes the gallery with the given id. [Admin]
+- `_gallery refresh` refreshes the config. [Bot Owner]
 
 # Mirror
 - `_mirror create` creates a new empty mirror entry.
