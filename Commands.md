@@ -34,7 +34,9 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`
 - `_unmute server <@user or user id>` unmutes the user on the whole server.
 - `_kick <@user or user id>` kicks the user from the server.
 - `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last `<days>` days of messages if provided.
-- `_echo <channel> <message>` make the bot say `<message>` in the specified `<channel>`.
+- `_say <channel> <message>` make the bot say `<message>` in the specified `<channel>`. [mod]
+- `_edit <channel> <message id> <message>` edit a message sent by robyul. [admin]
+- `_upload <channel> + ATTACHMENT` upload a file in `<channel>`. [mod]
 - `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
 - `_inspect-extended [<@user or user id>]` like `_inspect` with more information.
 - `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
