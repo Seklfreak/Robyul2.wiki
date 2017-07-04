@@ -2,7 +2,7 @@
 
 Admin Roles: `Admin`, `Admins`, `ADMIN`
 
-Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`
+Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Minimod`
 
 (DM `Sekl#7397` if you think a role should be added.)
 
