@@ -212,6 +212,10 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_nuke log` shows past nukes. [mods]
 - `_nuke user <user id/mention> "<reason>"` nukes a user. [nuke mods]
 
+# Troublemaker
+- `_troublemaker participate [<log channel>]` Call it with the channel parameter to enable the troublemaker log in the given channel. Call it again without the parameter to disable the log. [admins]
+- `_troublemaker <user id/mention> <reason>` reports an user. A report will posted on all discord which enabled the troublemaker log with the command above. 
+
 # Dig
 - `_dig <name (eg. slmn.de)> <type (eg. AAAA)> [@<DNS server>]` do dns queries.
 
