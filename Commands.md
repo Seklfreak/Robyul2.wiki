@@ -37,8 +37,8 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_say <channel> <message>` make the bot say `<message>` in the specified `<channel>`. [mod]
 - `_edit <channel> <message id> <message>` edit a message sent by robyul. [admin]
 - `_upload <channel> + ATTACHMENT` upload a file in `<channel>`. [mod]
-- `_inspect [<@user or user id>]` shows various information about the given user relevant to mods.
-- `_inspect-extended [<@user or user id>]` like `_inspect` with more information.
+- `_inspect [<@user or user id>] [text]` shows various information about the given user relevant to mods.
+- `_inspect-extended [<@user or user id>] [text]` like `_inspect` with more information.
 - `_auto-inspects-channel [<channel # or id>]` prints the information above for users who join and different occasions.
 - `_search-user <search text>` searches for users with text in their name.
 - `_leave-server <server id>` makes robyul leave a server. [bot owner]
@@ -97,7 +97,7 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_lf topartists [<lastfm username or @user>]` get your or an users top artists.
 - `_lf toptracks [<lastfm username or @user>]` get your or an users top tracks.
 - `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
-- `_lf server-top <overall/week/month/3month/6month/year>` shows the top tracks of all last.fm users on this server combined for the given timespan.
+- `_lf server-top [<overall/week/month/3month/6month/year>]` shows the top tracks of all last.fm users on this server combined for the given timespan, by default overall.
 - `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
 
 # Bias
