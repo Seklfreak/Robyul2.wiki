@@ -97,7 +97,8 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_lf topartists [<lastfm username or @user>]` get your or an users top artists.
 - `_lf toptracks [<lastfm username or @user>]` get your or an users top tracks.
 - `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
-- `_lf set <lastfm username>` saves your own username so you don't have to type it every time.
+- `_lf server-top <overall/week/month/3month/6month/year>` shows the top tracks of all last.fm users on this server combined for the given timespan.
+- `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
 
 # Bias
 - `_bias stats` view statitics about the assigned bias roles on this server.
