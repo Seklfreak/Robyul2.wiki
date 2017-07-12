@@ -101,10 +101,10 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 
 # Bias
 - `_bias stats` view statitics about the assigned bias roles on this server.
-- `_bias help` shows information about the bias settings.
-- `_bias refresh` updates the cached bias config.
-- `_bias set-config <channel # or id> + ATTACHMENT` sets the bias config for a channel.
-- `_bias get-config <channel # or id>` get the bias config for a channel.
+- `_bias help` shows information about the bias settings. [admins]
+- `_bias refresh` updates the cached bias config. [botowners]
+- `_bias set-config <channel # or id> + ATTACHMENT` sets the bias config for a channel. [admins]
+- `_bias get-config <channel # or id>` get the bias config for a channel. [admins]
 
 # Guild Announcements
 - `_guildannouncements set guild_join <channel> <text>` enables the welcome message with `<text>` in `<channel>`.
