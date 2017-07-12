@@ -103,8 +103,10 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_bias stats` view statitics about the assigned bias roles on this server.
 - `_bias help` shows information about the bias settings. [admin]
 - `_bias refresh` updates the cached bias config. [bot owner]
-- `_bias set-config <channel # or id> + ATTACHMENT` sets the bias config for a channel. [admin]
+- `_bias set-config <channel # or id> + ATTACHMENT` sets the bias config for a channel. Please attach a Bias Config JSON to the command. [admin]
 - `_bias get-config <channel # or id>` get the bias config for a channel. [admin]
+
+Example Bias Config JSON in use on the I.O.I Discord: https://gist.github.com/Seklfreak/e7275e41671081724e5580b312a3e82e . If you have trouble creating your own Bias Config JSON just DM `Sekl#7397` on Discord.
 
 # Guild Announcements
 - `_guildannouncements set guild_join <channel> <text>` enables the welcome message with `<text>` in `<channel>`.
