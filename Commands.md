@@ -98,13 +98,13 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_lf toptracks [<lastfm username or @user>]` get your or an users top tracks.
 - `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
 - `_lf server-top [<overall/week/month/3month/6month/year>]` shows the top tracks of all last.fm users on this server combined for the given timespan, by default overall.
-- `_lf topalbums [<lastfm username or @user>]` get your or an users top albums.
 
 # Bias
 - `_bias stats` view statitics about the assigned bias roles on this server.
 - `_bias help` shows information about the bias settings.
 - `_bias refresh` updates the cached bias config.
-- `_bias new-config` creates a new empty config in the database.
+- `_bias set-config <channel # or id> + ATTACHMENT` sets the bias config for a channel.
+- `_bias get-config <channel # or id>` get the bias config for a channel.
 
 # Guild Announcements
 - `_guildannouncements set guild_join <channel> <text>` enables the welcome message with `<text>` in `<channel>`.
