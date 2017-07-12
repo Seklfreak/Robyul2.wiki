@@ -36,6 +36,7 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 - `_ban <@user or user id> [<days>]` bans the user from the server, and deletes the messages for the last `<days>` days of messages if provided.
 - `_say <channel> <message>` make the bot say `<message>` in the specified `<channel>`. [mod]
 - `_edit <channel> <message id> <message>` edit a message sent by robyul. [admin]
+- `_get <channel> <message>` get the content of a specified message. [mod]
 - `_upload <channel> + ATTACHMENT` upload a file in `<channel>`. [mod]
 - `_inspect [<@user or user id>] [text]` shows various information about the given user relevant to mods.
 - `_inspect-extended [<@user or user id>] [text]` like `_inspect` with more information.
