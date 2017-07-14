@@ -155,3 +155,21 @@ Name: `kyla1`, Submitted By: `Atlast_3005`
 ![](http://i.imgur.com/6kE7KQg.jpg)
 
 ***
+
+Name: `ilhoon1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/73Iv2px.jpg)
+
+***
+
+Name: `hyunsik1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/dGkjVc3.jpg)
+
+***
+
+Name: `sungjae1 `, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/4bBqAMQ.jpg)
+
+***
