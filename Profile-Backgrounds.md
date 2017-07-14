@@ -284,7 +284,7 @@ Name: `yerinxsinb1`, Submitted By: `K0reyan`
 
 Name: `yuju1`, Submitted By: `K0reyan`
 
-![](http://i.imgur.com/zIUxxoE.jpg)
+![](http://i.imgur.com/PAEEPCW.jpg)
 
 ***
 
