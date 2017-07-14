@@ -150,8 +150,8 @@ Name: `chungha1`, Submitted By: `casker`
 
 ***
 
-Name: `gfriend1`, Submitted By: `K0reyan`
+Name: `kyla1`, Submitted By: `Atlast_3005`
 
-![](http://i.imgur.com/gkbakuB.jpg)
+![](http://i.imgur.com/6kE7KQg.jpg)
 
 ***
