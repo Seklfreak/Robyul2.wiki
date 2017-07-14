@@ -2,7 +2,7 @@
 
 Set your own background using `_profile background <background name>`, for example `_profile background robyul`.
 
-You can submit your own backgrounds [here]().
+You can submit your own backgrounds [here](https://goo.gl/forms/ZYFCGWNi5tYPAfki2).
 
 ***
 
