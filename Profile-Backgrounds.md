@@ -210,7 +210,7 @@ Name: `eunha1 `, Submitted By: `Scotto`
 
 ***
 
-Name: `jisoo1`, Submitted By: `Anonymous`
+Name: `jisoo1`, Submitted By: `Laura`
 
 ![](http://i.imgur.com/Kns8swg.png)
 
