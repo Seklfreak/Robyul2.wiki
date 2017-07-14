@@ -288,8 +288,14 @@ Name: `yuju1`, Submitted By: `K0reyan`
 
 ***
 
-Name: `chungha2`, Submitted By: `메롱이 `
+Name: `chungha2`, Submitted By: `메롱이`
 
 ![](http://i.imgur.com/BzMBGxW.jpg)
+
+***
+
+Name: `gsoul1`, Submitted By: `Sunny`
+
+![](http://i.imgur.com/4TMOzFW.png)
 
 ***
