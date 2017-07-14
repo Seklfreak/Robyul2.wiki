@@ -140,7 +140,7 @@ Name: `kyulkyung1`, Submitted By: `Bacca`
 
 Name: `umji1`, Submitted By: `K0reyan`
 
-![](http://i.imgur.com/ulyGly6.jpg)
+![](http://i.imgur.com/XRuuUyg.jpg)
 
 ***
 
