@@ -191,3 +191,9 @@ Name: `ioi1 `, Submitted By: `casker`
 ![](http://i.imgur.com/Ke2RXI1.jpg)
 
 ***
+
+Name: `rocky1 `, Submitted By: `cait `
+
+![](http://i.imgur.com/uHIuWfS.png)
+
+***
