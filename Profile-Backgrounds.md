@@ -78,50 +78,74 @@ Name: `frogprince1`, Submitted By: `jDee `
 
 ***
 
-Name: `chaeyeon1`, Submitted By: `Attila The Fun `
+Name: `chaeyeon1`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/Mss7DCO.png)
 
 ***
 
-Name: `chaeyeon2`, Submitted By: `Attila The Fun `
+Name: `chaeyeon2`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/WqgKWmc.png)
 
 ***
 
-Name: `ioi-timeslip1`, Submitted By: `Attila The Fun `
+Name: `ioi-timeslip1`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/8Rio7nL.png)
 
 ***
 
-Name: `nayoung1`, Submitted By: `Attila The Fun `
+Name: `nayoung1`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/hpz6K7U.png)
 
 ***
 
-Name: `sohye2`, Submitted By: `Attila The Fun `
+Name: `sohye2`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/Xn03Zo1.png)
 
 ***
 
-Name: `somi1`, Submitted By: `Attila The Fun `
+Name: `somi1`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/o8ewNUD.png)
 
 ***
 
-Name: `somi2`, Submitted By: `Attila The Fun `
+Name: `somi2`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/Ph201zc.png)
 
 ***
 
-Name: `somi3`, Submitted By: `Attila The Fun `
+Name: `somi3`, Submitted By: `Attila The Fun`
 
 ![](http://i.imgur.com/IBXC6jR.png)
+
+***
+
+Name: `btob1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/ZQE0Yx7.jpg)
+
+***
+
+Name: `kyulkyung1`, Submitted By: `Bacca`
+
+![](http://i.imgur.com/0RoS9vI.jpg)
+
+***
+
+Name: `umji1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/ulyGly6.jpg)
+
+***
+
+Name: `chungha1`, Submitted By: `casker`
+
+![](http://i.imgur.com/7yG7GS0.jpg)
 
 ***
