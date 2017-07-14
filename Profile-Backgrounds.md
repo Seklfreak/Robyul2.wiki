@@ -233,3 +233,63 @@ Name: `irene2`, Submitted By: `Wooricallie`
 ![](http://i.imgur.com/bbMoVLt.png)
 
 ***
+
+Name: `changsub1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/IGKptH5.jpg)
+
+***
+
+Name: `eunha2`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/209tig3.jpg)
+
+***
+
+Name: `eunkwang1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/wRNF0SM.jpg)
+
+***
+
+Name: `minhyuk1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/rePG5rR.jpg)
+
+***
+
+Name: `peniel1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/FqeYdQo.jpg)
+
+***
+
+Name: `sinb1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/mgJk5Gk.jpg)
+
+***
+
+Name: `yerin1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/l4WHTbc.jpg)
+
+***
+
+Name: `yerinxsinb1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/zIUxxoE.jpg)
+
+***
+
+Name: `yuju1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/zIUxxoE.jpg)
+
+***
+
+Name: `chungha2`, Submitted By: `메롱이 `
+
+![](http://i.imgur.com/AMxmvro.png)
+
+***
