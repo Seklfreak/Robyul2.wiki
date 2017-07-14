@@ -149,3 +149,9 @@ Name: `chungha1`, Submitted By: `casker`
 ![](http://i.imgur.com/7yG7GS0.jpg)
 
 ***
+
+Name: `gfriend1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/gkbakuB.jpg)
+
+***
