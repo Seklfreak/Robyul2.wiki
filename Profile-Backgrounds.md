@@ -173,3 +173,21 @@ Name: `sungjae1 `, Submitted By: `K0reyan`
 ![](http://i.imgur.com/4bBqAMQ.jpg)
 
 ***
+
+Name: `bts1 `, Submitted By: `lydia`
+
+![](http://i.imgur.com/4odnMt7.png)
+
+***
+
+Name: `mina1 `, Submitted By: `Laura`
+
+![](http://i.imgur.com/zuRYwRp.jpg)
+
+***
+
+Name: `ioi1 `, Submitted By: `casker`
+
+![](http://i.imgur.com/Ke2RXI1.jpg)
+
+***
