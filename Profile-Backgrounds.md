@@ -338,13 +338,13 @@ Name: `btobclock`, Submitted By: `K0reyan`
 
 Name: `zico1`, Submitted By: `K0reyan`
 
-![](http://i.imgur.com/omiV26J.jpg)
+![](http://i.imgur.com/MpGBUMq.jpg)
 
 ***
 
 Name: `junhyung1`, Submitted By: `K0reyan`
 
-![](http://i.imgur.com/MpGBUMq.jpg)
+![](http://i.imgur.com/omiV26J.jpg)
 
 ***
 
