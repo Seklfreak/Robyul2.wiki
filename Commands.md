@@ -142,16 +142,20 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_osu!ctb <username>` shows osu catch-the-beat stats for the username.
 - `_osu!taiko <username>` shows osu-taiko stats for the username.
 
-# levels
+# levels & profile
+- `_profile` displays your profile.
+- `_profile title <title text>` set your title.
+- `_profile bio <bio text>` set your bio.
+- `_profile background <background name>` set your background image. You can view a list of all backgrounds [here](https://github.com/Seklfreak/Robyul2/wiki/Profile-Backgrounds).
 - `_level <username>` shows the stats of an user.
 - `_level top` shows the top chatters on a server.
 - `_level global-top` shows the global top chatters.
 - `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforehand.
-- `_profile` displays your profile.
 - `_levels ignore user <@user or user id>` toggles EXP calculation for the user. [admin]
 - `_levels ignore channel <channel # or id>` toggles EXP calculation for the channel. [admin]
 - `_levels ignore list` shows currently ignored users and channels. [mod]
 - `_levels reset user <@user or user id>` resets the EXP and Levels for the user. [admin]
+- `_profile background add <name> <url>` adds a background to robyul. [bot owner]
 
 # gfycat
 - `_gfy [<link>] [<start in seconds> <duration in seconds>]` creates a gfycat of the passed link or the file attached to the command message.
