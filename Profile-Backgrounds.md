@@ -77,3 +77,51 @@ Name: `frogprince1`, Submitted By: `jDee `
 ![](http://i.imgur.com/LcNKgh7.png)
 
 ***
+
+Name: `chaeyeon1`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/Mss7DCO.png)
+
+***
+
+Name: `chaeyeon2`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/WqgKWmc.png)
+
+***
+
+Name: `ioi-timeslip1`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/8Rio7nL.png)
+
+***
+
+Name: `nayoung1`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/hpz6K7U.png)
+
+***
+
+Name: `sohye2`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/Xn03Zo1.png)
+
+***
+
+Name: `somi1`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/o8ewNUD.png)
+
+***
+
+Name: `somi2`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/Ph201zc.png)
+
+***
+
+Name: `somi3`, Submitted By: `Attila The Fun `
+
+![](http://i.imgur.com/IBXC6jR.png)
+
+***
