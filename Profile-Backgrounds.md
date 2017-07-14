@@ -23,3 +23,15 @@ Name: `chaeyoung1 `, Submitted By: `Kriani`
 ![](http://i.imgur.com/s6D1Jc3.jpg)
 
 ***
+
+Name: `kimlip1 `, Submitted By: `Sunny`
+
+![](http://i.imgur.com/UUZnHUn.png)
+
+***
+
+Name: `bona1 `, Submitted By: `Sunny`
+
+![](http://i.imgur.com/4PXmD9p.png)
+
+***
