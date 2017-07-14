@@ -299,3 +299,81 @@ Name: `gsoul1`, Submitted By: `Sunny`
 ![](http://i.imgur.com/4TMOzFW.png)
 
 ***
+
+Name: `blockb1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/KongPNa.jpg)
+
+***
+
+Name: `sohee1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/INMuLG4.jpg)
+
+***
+
+Name: `solbin1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/Hn0yqt2.jpg)
+
+***
+
+Name: `btob2`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/g4VdtVl.jpg)
+
+***
+
+Name: `wannaone1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/gvjKYf0.jpg)
+
+***
+
+Name: `btobclock`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/I8f5To8.jpg)
+
+***
+
+Name: `zico1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/omiV26J.jpg)
+
+***
+
+Name: `junhyung1`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/MpGBUMq.jpg)
+
+***
+
+Name: `sejeong1`, Submitted By: `Jmt`
+
+![](http://i.imgur.com/SEnEzvv.png)
+
+***
+
+Name: `wheein1`, Submitted By: `Jmt`
+
+![](http://i.imgur.com/ZB0Yfd0.jpg)
+
+***
+
+Name: `jungkook1`, Submitted By: `Kasai`
+
+![](http://i.imgur.com/1TI0yoM.jpg)
+
+***
+
+Name: `momo1`, Submitted By: `Kasai`
+
+![](http://i.imgur.com/ErEvAZ9.jpg)
+
+***
+
+Name: `jessicajung2`, Submitted By: `Based Yooa`
+
+![](http://i.imgur.com/az6gCEB.jpg)
+
+***
