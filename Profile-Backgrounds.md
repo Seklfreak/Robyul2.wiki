@@ -290,6 +290,6 @@ Name: `yuju1`, Submitted By: `K0reyan`
 
 Name: `chungha2`, Submitted By: `메롱이 `
 
-![](http://i.imgur.com/AMxmvro.png)
+![](http://i.imgur.com/BzMBGxW.jpg)
 
 ***
