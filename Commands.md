@@ -147,7 +147,8 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_profile title <title text>` set your title.
 - `_profile bio <bio text>` set your bio.
 - `_profile background <background name>` set your background image. You can view a list of all backgrounds [here](https://github.com/Seklfreak/Robyul2/wiki/Profile-Backgrounds).
-- `_level <username>` shows the stats of an user.
+- `_rep <@user or user id>` give a user a reputation point.
+- `_level <username>` shows the stats of a user.
 - `_level top` shows the top chatters on a server.
 - `_level global-top` shows the global top chatters.
 - `_level process-history` reads the chat history and gives 5 exp for every message. Resets all levels beforehand.
