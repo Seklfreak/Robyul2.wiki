@@ -773,3 +773,39 @@ Name: `Taeyeon1`, Submitted By: `Drew`
 ![](http://i.imgur.com/R7R3JNa.jpg)
 
 ***
+
+Name: `Je1`, Submitted By: `Laura`
+
+![](http://i.imgur.com/Finm4Zh.png)
+
+***
+
+Name: `GuguMina1`, Submitted By: `haerts`
+
+![](http://i.imgur.com/eY6Xt2G.png)
+
+***
+
+Name: `GuguMina2`, Submitted By: `haerts`
+
+![](http://i.imgur.com/oLuBfWd.png)
+
+***
+
+Name: `GuguMina3`, Submitted By: `haerts`
+
+![](http://i.imgur.com/IqZhx8P.png)
+
+***
+
+Name: `GuguMina4`, Submitted By: `haerts`
+
+![](http://i.imgur.com/nivQsQG.png)
+
+***
+
+Name: `GuguMina5`, Submitted By: `haerts`
+
+![](http://i.imgur.com/mRFUqcg.png)
+
+***
