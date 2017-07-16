@@ -160,7 +160,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_levels ignore list` shows currently ignored users and channels. [mod]
 - `_levels reset user <@user or user id>` resets the EXP and Levels for the user. [admin]
 - `_profile background add <name> <url>` adds a background to robyul. [bot owner]
-- `_profile badge create <category name> <badge name> <image url, 28x28px> <border color, hex code> <min level to be able to get the badge, -1=available for nobody (you have to allow it for users), 0=available for everyone on your server> [<global, make the badge global, only for bot owners>]` create a badge for your server. [admin]
+- `_profile badge create <category name> <badge name> <image url, 28x28px, DIRECT LINK> <border color, hex code> <min level to be able to get the badge, -1=available for nobody (you have to allow it for users), 0=available for everyone on your server> [<global, make the badge global, only for bot owners>]` create a badge for your server. [admin]
 - `_profile badge delete <category name> <badge name>` deletes a badge from your server. [admin]
 - `_profile badge allow <@user or user id> <category name> <badge name>` make a badge available for an user regardless of level requirement. Run it again to remove user from the list again. [mod]
 - `_profile badge deny <@user or user id> <category name> <badge name>` make a badge unavailable for an user regardless of level requirement. Run it again to remove user from the list again. [mod]
