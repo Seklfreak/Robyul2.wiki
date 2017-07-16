@@ -859,3 +859,219 @@ Name: `Roa2`, Submitted By: `Jay`
 ![](http://i.imgur.com/Diqf1cO.png)
 
 ***
+
+Name: `HalloweenYoonaXSeohyun`, Submitted By: `bulggi`
+
+![](http://i.imgur.com/JVFBZnv.png)
+
+***
+
+Name: `Astro1`, Submitted By: `cait`
+
+![](http://i.imgur.com/VGWML2h.png)
+
+***
+
+Name: `AstroJump`, Submitted By: `cait`
+
+![](http://i.imgur.com/ElWF8yD.jpg)
+
+***
+
+Name: `AstroLightsticks`, Submitted By: `cait`
+
+![](http://i.imgur.com/r9hN77Z.png)
+
+***
+
+Name: `ExoBaekhyun1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/f0ZRHPp.jpg)
+
+***
+
+Name: `ExoBaekhyun2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/9BPiZYg.jpg)
+
+***
+
+Name: `ExoChanyeol1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/byG9Iwm.jpg)
+
+***
+
+Name: `ExoChanyeol2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/dkYKAzw.jpg)
+
+***
+
+Name: `ExoChen1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/x6Eqnwl.jpg)
+
+***
+
+Name: `ExoChen2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/suwZ28z.jpg)
+
+***
+
+Name: `ExoDO1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/A1gWO2C.jpg)
+
+***
+
+Name: `ExoDO2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/YAYQGfJ.jpg)
+
+***
+
+Name: `ExoKai1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/c4V0Hwe.jpg)
+
+***
+
+Name: `ExoKai2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/ft5zODO.jpg)
+
+***
+
+Name: `ExoKris1`, Submitted By: `ang`
+
+![](http://i.imgur.com/OWaPYl9.jpg)
+
+***
+
+Name: `ExoKris2`, Submitted By: `ang`
+
+![](http://i.imgur.com/Hpt7OYT.jpg)
+
+***
+
+Name: `ExoLay1`, Submitted By: `ang`
+
+![](http://i.imgur.com/3xfQEAd.jpg)
+
+***
+
+Name: `ExoLay2`, Submitted By: `ang`
+
+![](http://i.imgur.com/5Wp1DE7.jpg)
+
+***
+
+Name: `ExoLuhan1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/7z8a204.jpg)
+
+***
+
+Name: `ExoLuhan2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/JOCykXt.jpg)
+
+***
+
+Name: `ExoSehun1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/k9amkLS.jpg)
+
+***
+
+Name: `ExoSehun2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/dSPYMKo.jpg)
+
+***
+
+Name: `ExoSuho1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/qRn6dN1.jpg)
+
+***
+
+Name: `ExoSuho2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/XELu0pP.jpg)
+
+***
+
+Name: `ExoTao1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/WH1AMN2.jpg)
+
+***
+
+Name: `ExoTao2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/71PRLcn.jpg)
+
+***
+
+Name: `ExoXiumin1`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/dSPjw6B.jpg)
+
+***
+
+Name: `ExoXiumin2`, Submitted By: `jamie 🐱`
+
+![](http://i.imgur.com/OF875S1.jpg)
+
+***
+
+Name: `ExoXiumin3`, Submitted By: `ang`
+
+![](http://i.imgur.com/OHVf71A.jpg)
+
+***
+
+Name: `Jin1`, Submitted By: `Nanaiko`
+
+![](http://i.imgur.com/aBy9E06.jpg)
+
+***
+
+Name: `Jin2`, Submitted By: `Nanaiko`
+
+![](http://i.imgur.com/u8gGUQZ.jpg)
+
+***
+
+Name: `Jin3`, Submitted By: `Nanaiko`
+
+![](http://i.imgur.com/ypaO9a0.png)
+
+***
+
+Name: `MoonbinWinking`, Submitted By: `cait`
+
+![](http://i.imgur.com/7vtgsGt.png)
+
+***
+
+Name: `Rocky2`, Submitted By: `cait`
+
+![](http://i.imgur.com/42XQmC3.png)
+
+***
+
+Name: `Rocky3`, Submitted By: `cait`
+
+![](http://i.imgur.com/PpnBpT6.png)
+
+***
+
+Name: `RockyPeace`, Submitted By: `cait`
+
+![](http://i.imgur.com/O9ZWQEZ.png)
+
+***
