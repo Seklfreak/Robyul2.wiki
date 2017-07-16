@@ -4,6 +4,8 @@ Set your own background using `_profile background <background name>`, for examp
 
 You can submit your own backgrounds [here](https://goo.gl/forms/ZYFCGWNi5tYPAfki2).
 
+Try out your backgrounds before submitting them with [this](http://i.imgur.com/r7DN340.png) template.
+
 ***
 
 Name: `robyul`, Submitted By: `Robyul`
