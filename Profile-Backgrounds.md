@@ -847,3 +847,15 @@ Name: `Bella1`, Submitted By: `Starshapedgummy`
 ![](http://i.imgur.com/EfTKnGt.jpg)
 
 ***
+
+Name: `Roa1`, Submitted By: `Jay`
+
+![](http://i.imgur.com/jqj8ggt.png)
+
+***
+
+Name: `Roa2`, Submitted By: `Jay`
+
+![](http://i.imgur.com/Diqf1cO.png)
+
+***
