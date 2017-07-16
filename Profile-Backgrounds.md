@@ -811,3 +811,33 @@ Name: `GuguMina5`, Submitted By: `haerts`
 ![](http://i.imgur.com/mRFUqcg.png)
 
 ***
+
+Name: `Doyeon1`, Submitted By: `니키`
+
+![](http://i.imgur.com/JnSWMtY.png)
+
+***
+
+Name: `Jooheon1`, Submitted By: `ded`
+
+![](http://i.imgur.com/SM0rDpM.png)
+
+***
+
+Name: `Somyeong1`, Submitted By: `박소명`
+
+![](http://i.imgur.com/u8WsOnH.png)
+
+***
+
+Name: `Somyeong2`, Submitted By: `박소명`
+
+![](http://i.imgur.com/IfcI2pM.png)
+
+***
+
+Name: `Victoria1`, Submitted By: `Sowonnieeeee`
+
+![](http://i.imgur.com/chwZvqf.jpg)
+
+***
