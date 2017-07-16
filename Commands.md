@@ -6,8 +6,7 @@ Mod Roles: `Mod`, `Mods`, `Moderator`, `Moderators`, `Mod Trainee`, `MOD`, `Mini
 
 (DM `Sekl#7397` if you think a role should be added.)
 
-`<>` is for parameters, do not put the `<>` in the actual command!
-`[]` is for optional parameters, do not put `[]` in the actual command.
+`<>` is for parameters, `[]` is for optional parameters. Do not put these brackets in the actual command!
 
 ### Hosting is expensive and developing is time consuming: [Support me on Patreon!](https://www.patreon.com/sekl)
 
