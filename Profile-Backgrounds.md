@@ -1432,13 +1432,13 @@ Name: `SeventeenJeonghan2`, Submitted By: `Yoon`
 
 Name: `SNSDTaeyeon1`, Submitted By: `Olette 『태연』`
 
-![](http://i.imgur.com/l8GkIqP.jpg)
+![](http://i.imgur.com/ycCAPDF.png)
 
 ***
 
 Name: `SNSDTiffanySunglasses`, Submitted By: `izzy`
 
-![](http://i.imgur.com/QSBS8cU.jpg)
+![](http://i.imgur.com/l8GkIqP.jpg)
 
 ***
 
