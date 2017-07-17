@@ -150,6 +150,7 @@ Available placeholders for `<text>`: `{USER_USERNAME}`, `{USER_ID}`, `{USER_DISC
 - `_profile bio <bio text>` set your bio.
 - `_profile background <background name>` set your background image. You can view a list of all backgrounds [here](https://github.com/Seklfreak/Robyul2/wiki/Profile-Backgrounds).
 - `_profile badge` choose badges for your profile, only shows badges available on the server you run the command on (and global badges).
+- `_profile badge move <category name> <badge name> <new spot #>` reorder badges on your profile.
 - `_rep <@user or user id>` give a user a reputation point.
 - `_level <username>` shows the stats of a user.
 - `_level top` shows the top chatters on a server.
