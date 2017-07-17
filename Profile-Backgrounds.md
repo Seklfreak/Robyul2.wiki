@@ -1388,13 +1388,13 @@ Name: `NCTTaeyong2`, Submitted By: `ponyo`
 
 ***
 
-Name: `NCTTaeyong3`, Submitted By: `ponyo`
+Name: `NCTTaeyong3`, Submitted By: `Yoon`
 
 ![](http://i.imgur.com/Cxgk2XN.jpg)
 
 ***
 
-Name: `NCTTaeyong4`, Submitted By: `Yoon`
+Name: `NCTTaeyong4`, Submitted By: `ponyo`
 
 ![](http://i.imgur.com/9HxgC3x.png)
 
