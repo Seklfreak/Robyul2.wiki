@@ -1406,27 +1406,21 @@ Name: `NCTYuta1`, Submitted By: `Yoon`
 
 ***
 
-Name: `NCTYuta1`, Submitted By: `Yoon`
+Name: `SeventeenHoshi1`, Submitted By: `Yoon`
 
 ![](http://i.imgur.com/X6wGTIm.png)
 
 ***
 
-Name: `SeventeenHoshi1`, Submitted By: `Yoon`
+Name: `SeventeenJeonghan1`, Submitted By: `Yoon`
 
 ![](http://i.imgur.com/3LaLimk.png)
 
 ***
 
-Name: `SeventeenJeonghan1`, Submitted By: `Yoon`
-
-![](http://i.imgur.com/3cWEV3m.png)
-
-***
-
 Name: `SeventeenJeonghan2`, Submitted By: `Yoon`
 
-![](http://i.imgur.com/ycCAPDF.png)
+![](http://i.imgur.com/3cWEV3m.png)
 
 ***
 
