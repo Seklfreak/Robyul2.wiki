@@ -1453,3 +1453,21 @@ Name: `VIXXN1`, Submitted By: `Yoon`
 ![](http://i.imgur.com/y8pyWVu.jpg)
 
 ***
+
+Name: `leunseo`, Submitted By: `Ekgus`
+
+![](http://i.imgur.com/S7k034c.png)
+
+***
+
+Name: `ludasip`, Submitted By: `Ekgus`
+
+![](http://i.imgur.com/hovwV8s.png)
+
+***
+
+Name: `merongie`, Submitted By: `Ekgus`
+
+![](http://i.imgur.com/JodmTVL.png)
+
+***
