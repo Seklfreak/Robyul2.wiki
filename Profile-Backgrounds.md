@@ -1453,3 +1453,21 @@ Name: `VIXXN1`, Submitted By: `Yoon`
 ![](http://i.imgur.com/y8pyWVu.jpg)
 
 ***
+
+Name: `woohyun1`, Submitted By: `Ponyo`
+
+![](http://i.imgur.com/xFTZOcV.png)
+
+***
+
+Name: `btob5`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/Rjv9gTx.jpg)
+
+***
+
+Name: `btobitsokay`, Submitted By: `K0reyan`
+
+![](http://i.imgur.com/8i0TSaH.jpg)
+
+***
