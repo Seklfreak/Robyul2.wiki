@@ -1702,7 +1702,7 @@ Name: `TWICEOneInAMillion1`, Submitted By: `wao`
 
 Name: `IdolSchoolHongSiwoo1`, Submitted By: `List`
 
-![](http://i.imgur.com/OyTWfaM.jpg)
+![](http://i.imgur.com/lA5rlvH.jpg)
 
 ***
 
