@@ -17,7 +17,7 @@ AddFileMetadata{
 
 `source` can not be empty, should be the module name
 
-`public` if set to true, files can be retrieved via the robyul web proxy.
+`public` if set to true, file can be retrieved via the robyul web proxy.
 
 
 ### Retrieving files
