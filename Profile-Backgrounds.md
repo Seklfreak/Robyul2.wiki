@@ -1,1 +1,0 @@
-You can find the background list now [here](https://robyul.chat/profile/backgrounds).
