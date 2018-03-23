@@ -29,7 +29,7 @@ a file cache is already utilised in `RetrieveFile`, you don't have to cache it y
 ```golang
 link, err = GetFileLink(objectName string)
 ```
-gets the public web url for a file.
+gets the public web url for a file, returns an error if the object is not set to be public.
 
 ### Deleting files
 ```golang
