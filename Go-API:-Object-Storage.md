@@ -1,24 +1,31 @@
 ### Uploading files
 ```golang
-err = helpers.UploadFile(objectName string, data []byte, metadata map[string]string)
+objectName, err = helpers.AddFile(name string, data []byte, metadata AddFileMetadata, source string, public bool)
 ```
 
-`objectName` is used to retrieve the file later, it should be prefixed with the module name to avoid overlaps
-`metadata` can be nil, but it is recommended to store some data there, for example:
+`name` is used to retrieve the file later, it can and is recommended to be empty, robyul will generate an unique filename on it's own then.
+`metadata` is a struct with metadata:
 ```golang
-map[string]string{
-                        "userid":    userID,
-                        "channelid": channelID,
-                        "guildid":   guildID,
-                    }
+AddFileMetadata{
+	Filename           string            // the actual file name, can be empty
+	ChannelID          string            // the source channel ID, can be empty, but should be set if possible
+	UserID             string            // the source user ID, can be empty, but should be set if possible
+	AdditionalMetadata map[string]string // additional metadata attached to the object
+}
 ```
-and whatever else might be relevant.
+`source` can not be empty, should be the module name
+`public` if set to true, files can be retrieved via the robyul web proxy.
 
 ### Retrieving files
 ```golang
 data, err = helpers.RetrieveFile(objectName string)
 ```
 a file cache is already utilised in `RetrieveFile`, you don't have to cache it yourself.
+
+```golang
+link, err = GetFileLink(objectName string)
+```
+gets the public web url for a file.
 
 ### Deleting files
 ```golang
