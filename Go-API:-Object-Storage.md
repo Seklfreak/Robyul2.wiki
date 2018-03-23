@@ -4,6 +4,7 @@ objectName, err = helpers.AddFile(name string, data []byte, metadata AddFileMeta
 ```
 
 `name` is used to retrieve the file later, it can and is recommended to be empty, robyul will generate an unique filename on it's own then.
+
 `metadata` is a struct with metadata:
 ```golang
 AddFileMetadata{
@@ -13,8 +14,11 @@ AddFileMetadata{
 	AdditionalMetadata map[string]string // additional metadata attached to the object
 }
 ```
+
 `source` can not be empty, should be the module name
+
 `public` if set to true, files can be retrieved via the robyul web proxy.
+
 
 ### Retrieving files
 ```golang
