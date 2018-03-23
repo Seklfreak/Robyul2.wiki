@@ -16,7 +16,7 @@ and whatever else might be relevant.
 
 ### Retrieving files
 ```golang
-data []byte, err = helpers.RetrieveFile(objectName string)
+data, err = helpers.RetrieveFile(objectName string)
 ```
 a file cache is already utilised in `RetrieveFile`, you don't have to cache it yourself.
 
